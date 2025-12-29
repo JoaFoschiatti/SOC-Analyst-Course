@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "7f76c98f9f002862",
+    "type": "split",
+    "children": [
+      {
+        "id": "24effdce125e5c85",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f35675e972f71bfb",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3561a909618e666c",
+    "type": "split",
+    "children": [
+      {
+        "id": "144e760cd7e2a1b6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3c40c758b6a4b600",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c4fc32d3760f3376",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dbc8adbfe0873ef9",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7fde2c4ff59a6917",
+    "type": "split",
+    "children": [
+      {
+        "id": "670c575c66bbe04c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e3bdbbf19da5921d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00-Dashboard/Home.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Home"
+            }
+          },
+          {
+            "id": "9b521ec2307b68b9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "00-Dashboard/Home.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Home"
+            }
+          },
+          {
+            "id": "d557696412ecb613",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9f6d22c265d976f0",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "dff588a404284dfa",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00-Dashboard/Home.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Home"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f35675e972f71bfb",
+  "lastOpenFiles": [
+    "README.md",
+    "Recursos/Cheatsheets/Index-Cheatsheets.md.tmp.116791.1766968386731",
+    "Casos-Estudio/Data-Exfiltration/Caso-031-Cloud-Exfil.md",
+    "Casos-Estudio/Data-Exfiltration/Caso-031-Cloud-Exfil.md.tmp.116791.1766968340810",
+    "Casos-Estudio/Data-Exfiltration/Caso-030-DNS-Tunneling.md",
+    "Casos-Estudio/Data-Exfiltration/Caso-030-DNS-Tunneling.md.tmp.116791.1766968340173",
+    "Casos-Estudio/BruteForce/Caso-021-RDP-Bruteforce.md",
+    "Casos-Estudio/BruteForce/Caso-021-RDP-Bruteforce.md.tmp.116791.1766968128670",
+    "Casos-Estudio/BruteForce/Caso-020-SSH-Bruteforce.md",
+    "Casos-Estudio/BruteForce/Caso-020-SSH-Bruteforce.md.tmp.116791.1766968127896",
+    "Casos-Estudio/Ransomware/Caso-011-Ryuk.md",
+    "Casos-Estudio/Ransomware/Caso-011-Ryuk.md.tmp.116791.1766967959574",
+    "Casos-Estudio/Ransomware/Caso-010-LockBit.md",
+    "Casos-Estudio/Ransomware/Caso-010-LockBit.md.tmp.116791.1766967958726",
+    "Casos-Estudio/Phishing/Caso-003-Attachment-Malware.md",
+    "Casos-Estudio/Phishing/Caso-003-Attachment-Malware.md.tmp.116791.1766967777749",
+    "Casos-Estudio/Phishing/Caso-002-Spear-Phishing-CEO.md",
+    "Casos-Estudio/Phishing/Caso-001-Credential-Phishing.md",
+    "Casos-Estudio/Phishing/Caso-001-Credential-Phishing.md.tmp.116791.1766967776213",
+    "Recursos/Cheatsheets/SOC-Daily-Tasks.md",
+    "Recursos/Cheatsheets/Nmap-Commands.md",
+    "Recursos/Cheatsheets/Nmap-Commands.md.tmp.116791.1766967467670",
+    "Recursos/Cheatsheets/Volatility-Commands.md",
+    "Recursos/Cheatsheets/Elastic-KQL.md",
+    "Recursos/Cheatsheets/Network-Protocols.md",
+    "Recursos/Cheatsheets/Threat-Intel-Sources.md",
+    "Recursos/Cheatsheets/Log-Sources.md",
+    "Recursos/Cheatsheets/Malware-Indicators.md",
+    "Recursos/Cheatsheets/Ports-Services.md",
+    "Recursos/Cheatsheets/Incident-Response-Steps.md",
+    "Recursos/Cheatsheets/Regex-Patterns.md",
+    "Recursos/Cheatsheets/MITRE-ATTCK-Quick.md",
+    "Recursos/Cheatsheets/Wireshark-Filters.md",
+    "Recursos/Cheatsheets/Splunk-SPL.md",
+    "Recursos/Cheatsheets/PowerShell-Commands.md",
+    "Recursos/Cheatsheets/Linux-Commands.md"
+  ]
+}
